@@ -1,0 +1,13 @@
+{
+"companyName": "Koey",
+"productName": "Ian's Birthday_Unity",
+"dataUrl": "ian_birthday_output.data.unityweb",
+"asmCodeUrl": "ian_birthday_output.asm.code.unityweb",
+"asmMemoryUrl": "ian_birthday_output.asm.memory.unityweb",
+"asmFrameworkUrl": "ian_birthday_output.asm.framework.unityweb",
+"TOTAL_MEMORY": 536870912,
+"graphicsAPI": ["WebGL 2.0", "WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"splashScreenStyle": "Dark",
+"backgroundColor": "#231F20"
+}
